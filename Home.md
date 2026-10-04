@@ -1,5 +1,7 @@
 [Welcome to the a_kanoid wiki!](https://github.com/barionleg/a_kanoid/wiki/Home/)
 
+lokalt: 2 ​ 3 D:\KIM\I_VICE_13\files files\MSIExtractor_v4.01
+
 
 A_KANOID game
 -------------
